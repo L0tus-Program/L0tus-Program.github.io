@@ -1,0 +1,4 @@
+# app-ads.txt do Apaguei (AdMob).
+# Troque a linha abaixo pela que o AdMob mostra em Apps > Ver todos os apps > app-ads.txt
+# e tire o "#" do inicio. O pub-... e o seu ID de editor do AdMob.
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
